@@ -1,4 +1,9 @@
+joblib
 kagglehub
+matplotlib
+numpy
 pandas
+pillow
 pyside6
 scikit-learn
+scipy

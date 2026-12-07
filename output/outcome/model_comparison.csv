@@ -1,0 +1,6 @@
+model,can be chosen,validation balanced acc.,fold SD,train balanced acc.,AUC for death,log loss,Brier for death,average predicted death risk,Severe Disability recall,Fatal recall
+Guessing (outcome mix),no,0.25,0.0,0.25,0.5,1.3665,0.2136,0.3093,0.0,1.0
+"Baseline: logistic, 33 features",no,0.3175,0.014,0.3347,0.6444,1.337,0.2029,0.3096,0.0081,0.6855
+"Logistic, 13 features",yes,0.331,0.0099,0.3381,0.665,1.3145,0.1971,0.3089,0.0,0.8496
+"Forest, 13 features",yes,0.3402,0.0079,0.3543,0.6682,1.3121,0.1957,0.3099,0.0,0.8731
+"Forest, 13 features, balanced weights",yes,0.3327,0.0055,0.3821,0.6695,1.3307,0.1994,0.2536,0.1685,0.6742
