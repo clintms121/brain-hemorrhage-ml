@@ -1,0 +1,5 @@
+,predicted: Recovered,predicted: Rehabilitation Required,predicted: Severe Disability,predicted: Fatal
+actual: Recovered,56,59,0,106
+actual: Rehabilitation Required,32,67,0,186
+actual: Severe Disability,19,42,0,124
+actual: Fatal,11,32,0,266

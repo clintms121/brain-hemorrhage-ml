@@ -1,0 +1,13 @@
+{
+    // Put the project root on the import path in VS Code terminals, so a file in
+    // ml/, src/ or ui/ can run with the Run button and still import data.cleaning.
+    "terminal.integrated.env.windows": {
+        "PYTHONPATH": "${workspaceFolder}"
+    },
+    "terminal.integrated.env.osx": {
+        "PYTHONPATH": "${workspaceFolder}"
+    },
+    "terminal.integrated.env.linux": {
+        "PYTHONPATH": "${workspaceFolder}"
+    }
+}

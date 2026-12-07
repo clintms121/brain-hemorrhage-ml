@@ -1,0 +1,6 @@
+model,can be chosen,validation AUC,AUC fold SD,validation accuracy,train accuracy,sensitivity,specificity
+Guessing,no,0.5,0.0,0.5,0.5,0.0,1.0
+Shortcut check: file size only,no,0.7734,0.0936,0.6662,0.6859,0.6675,0.665
+Plain pixels (32x32) + PCA + logistic,yes,0.8173,0.0712,0.7362,0.8438,0.7025,0.77
+Measurements + logistic regression,yes,0.9755,0.0247,0.9262,0.9672,0.945,0.9075
+Measurements + random forest,yes,0.9789,0.0207,0.9362,0.9794,0.9375,0.935
